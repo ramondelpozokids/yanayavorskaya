@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora el museo virtual 3D de Yana Yavorskaya y descubre sus obras en una experiencia inmersiva.">
+  <meta name="theme-color" content="#111111">
+  <title>Museo Virtual | Yana Yavorskaya</title>
+  <style>
+    :root { color-scheme: dark; --bg:#111; --gold:#c7a875; --muted:#b8b2a8; }
+    * { box-sizing:border-box; }
+    html, body { margin:0; min-height:100%; background:var(--bg); color:#f5f2ec; font-family:Arial, Helvetica, sans-serif; }
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    .topbar { min-height:76px; padding:14px clamp(18px,4vw,56px); display:flex; align-items:center; justify-content:space-between; gap:20px; border-bottom:1px solid #ffffff20; }
+    .brand { color:#f5f2ec; text-decoration:none; font-family:Georgia,serif; font-size:clamp(18px,2vw,25px); letter-spacing:.04em; }
+    .brand span { display:block; margin-top:4px; color:var(--muted); font:10px Arial,sans-serif; letter-spacing:.22em; text-transform:uppercase; }
+    .back { color:var(--gold); text-decoration:none; font-size:13px; letter-spacing:.06em; }
+    .back:hover { color:#fff; }
+    main { flex:1; display:flex; flex-direction:column; min-height:0; }
+    .intro { padding:24px 20px 18px; text-align:center; }
+    .eyebrow { color:var(--gold); font-size:10px; letter-spacing:.24em; text-transform:uppercase; }
+    h1 { margin:9px 0 8px; font:normal clamp(27px,4vw,42px) Georgia,serif; }
+    .intro p { margin:0; color:var(--muted); font-size:14px; line-height:1.6; }
+    .museum-frame { position:relative; flex:1; min-height:560px; margin:0 clamp(12px,2vw,28px) 18px; border:1px solid #ffffff24; background:#191919; }
+    iframe { display:block; width:100%; height:100%; min-height:560px; border:0; background:#191919; }
+    .help { padding:0 20px 20px; text-align:center; color:#aaa39a; font-size:12px; }
+    .help a { color:var(--gold); }
+    @media (max-width:600px) {
+      .topbar { min-height:66px; }
+      .back { font-size:11px; }
+      .intro { padding-top:20px; }
+      .museum-frame { margin:0 8px 14px; min-height:65vh; }
+      iframe { min-height:65vh; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">Yana Yavorskaya<span>Arte contemporáneo</span></a>
+    <a class="back" href="index.html">← Volver a la página principal</a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow">Una experiencia inmersiva</div>
+      <h1>Museo virtual</h1>
+      <p>Recorre la galería, contempla las obras y descubre sus detalles.</p>
+    </section>
+
+    <section class="museum-frame" aria-label="Galería 3D de Yana Yavorskaya">
+      <!-- Sustituye la URL del iframe por la dirección pública de la galería 3D en Vercel. -->
+      <iframe
+        src="https://PON-AQUI-LA-URL-PUBLICA-DE-TU-GALERIA-3D"
+        title="Museo virtual 3D de Yana Yavorskaya"
+        allow="fullscreen; pointer-lock"
+        allowfullscreen
+        loading="eager">
+      </iframe>
+    </section>
+
+    <p class="help">Para una experiencia completa, utiliza un ordenador y activa el modo de pantalla completa si lo deseas.</p>
+  </main>
+</body>
+</html>
